@@ -1,0 +1,6 @@
+{"eventType":"PageViewed","page":"/catalogue","occurredAt":"2026-12-21T10:00:00Z"}
+{"eventType":"PageViewed","page":"/produit/PRD-7","occurredAt":"2026-12-21T10:01:00Z"}
+{"eventType":"PageViewed","page":"/panier","occurredAt":"2026-12-21T10:02:00Z"}
+{"eventType":"PageViewed","page":"/paiement","occurredAt":"2026-12-21T10:03:00Z"}
+{"eventType":"PageViewed","page":"/confirmation","occurredAt":"2026-12-21T10:04:00Z"}
+{"eventType":"PageViewed","page":"/catalogue","occurredAt":"2026-12-21T10:05:00Z"}

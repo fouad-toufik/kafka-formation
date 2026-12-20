@@ -1,0 +1,22 @@
+services:
+  kafka-formation:
+    image: nginx:alpine
+    container_name: kafka-formation
+    restart: unless-stopped
+    volumes:
+      - ./site:/usr/share/nginx/html:ro
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    networks: [proxy]
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.kafka-formation.rule=Host(`kafka.zolvensys.com`)
+      - traefik.http.routers.kafka-formation.entrypoints=websecure
+      - traefik.http.services.kafka-formation.loadbalancer.server.port=80
+      # --- Optionnel : protéger l'accès par un login commun donné en salle ---
+      # Générer le hash :  htpasswd -nbB participant 'MotDePasse'  (doubler les $ -> $$)
+      # - traefik.http.middlewares.kafka-auth.basicauth.users=participant:$$2y$$05$$....
+      # - traefik.http.routers.kafka-formation.middlewares=kafka-auth
+
+networks:
+  proxy:
+    external: true

@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+._*
+__MACOSX/
+
+# Fichiers locaux du lab (le .env.example, lui, est versionné)
+.env
+
+# Générés par web/build.sh
+web/site/kit/
+web/site/handbook/
+web/site/downloads/
+*.zip

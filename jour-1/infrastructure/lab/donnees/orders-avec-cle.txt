@@ -1,0 +1,8 @@
+ORD-1001|{"eventId":"6513270e-269e-4d37-b2a7-4de452e6b438","eventType":"OrderCreated","orderId":"ORD-1001","customerId":"CUS-042","items":[{"productId":"PRD-3","quantity":2,"unitPrice":149.9}],"totalAmount":299.8,"currency":"MAD","occurredAt":"2026-12-21T09:15:00Z"}
+ORD-1002|{"eventId":"d23f0824-128b-4f33-8c5c-7fd0a6a3a450","eventType":"OrderCreated","orderId":"ORD-1002","customerId":"CUS-017","items":[{"productId":"PRD-6","quantity":3,"unitPrice":49.9}],"totalAmount":149.7,"currency":"MAD","occurredAt":"2026-12-21T09:16:00Z"}
+ORD-1003|{"eventId":"9531985d-5d9d-49f8-9818-e811892f902b","eventType":"OrderCreated","orderId":"ORD-1003","customerId":"CUS-101","items":[{"productId":"PRD-2","quantity":2,"unitPrice":49.9}],"totalAmount":99.8,"currency":"MAD","occurredAt":"2026-12-21T09:17:00Z"}
+ORD-1004|{"eventId":"36f675cc-81e7-4ef5-a8e2-5d940ed90475","eventType":"OrderCreated","orderId":"ORD-1004","customerId":"CUS-008","items":[{"productId":"PRD-1","quantity":3,"unitPrice":299.0}],"totalAmount":897.0,"currency":"MAD","occurredAt":"2026-12-21T09:18:00Z"}
+ORD-1005|{"eventId":"6b0d549b-6f03-475a-9600-a35a099950d8","eventType":"OrderCreated","orderId":"ORD-1005","customerId":"CUS-042","items":[{"productId":"PRD-7","quantity":1,"unitPrice":49.9}],"totalAmount":49.9,"currency":"MAD","occurredAt":"2026-12-21T09:19:00Z"}
+ORD-1001|{"eventId":"8d116ece-1738-47d9-bd9c-172411e20b8f","eventType":"OrderConfirmed","orderId":"ORD-1001","occurredAt":"2026-12-21T09:21:00Z"}
+ORD-1003|{"eventId":"90c192cf-d3ac-44af-8f21-ddb66cad4a26","eventType":"OrderCancelled","orderId":"ORD-1003","occurredAt":"2026-12-21T09:22:00Z"}
+ORD-1001|{"eventId":"a170b338-3926-4059-b28c-105d1fb17c23","eventType":"OrderShipped","orderId":"ORD-1001","occurredAt":"2026-12-21T09:25:00Z"}
