@@ -1,0 +1,14 @@
+{
+  "type": "record",
+  "name": "Commande",
+  "namespace": "ma.bcloud.avro",
+  "doc": "L'événement métier envoyé dans Kafka (version Avro de la Commande de P6).",
+  "fields": [
+    {"name": "id",      "type": "string"},
+    {"name": "client",  "type": "string"},
+    {"name": "montant", "type": "double", "doc": "Montant"},
+    {"name": "statut",  "type": "string", "doc": "CREEE, PAYEE, LIVREE"},
+    {"name": "devise",  "type": "string", "default": "MAD",
+     "doc": "Champ AVEC valeur par défaut : un message écrit sans devise est lu avec devise = MAD (compatible BACKWARD)"}
+  ]
+}

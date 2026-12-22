@@ -30,7 +30,18 @@ Sans Git : bouton **Code → Download ZIP** en haut de cette page.
 | TP 1 — Installer un cluster, publier, consommer | [jour-1/tp1-installer-cluster-publier-consommer.pdf](jour-1/tp1-installer-cluster-publier-consommer.pdf) |
 | README du laboratoire | [jour-1/infrastructure/README.pdf](jour-1/infrastructure/README.pdf) |
 
-## Démarrer le laboratoire
+## Jour 2 — Développement : producteurs, consommateurs et offsets
+
+| Support | Fichier |
+|---|---|
+| Slides | [jour-2/slides.pdf](jour-2/slides.pdf) |
+| Support de cours | [jour-2/support-de-cours.pdf](jour-2/support-de-cours.pdf) |
+| TP 2 — Mini-boutique : commande, paiement, notification | [jour-2/tp2-mini-boutique.pdf](jour-2/tp2-mini-boutique.pdf) |
+| Projet Java des démos et du TP | [jour-2/kafka-java](jour-2/kafka-java) · [README](jour-2/kafka-java/README.pdf) |
+| Commandes des démos | [jour-2/kafka-java/COMMANDES-KAFKA.pdf](jour-2/kafka-java/COMMANDES-KAFKA.pdf) |
+| README du laboratoire (avec Schema Registry) | [jour-2/infrastructure/README.pdf](jour-2/infrastructure/README.pdf) |
+
+## Démarrer le laboratoire — Jour 1
 
 Prérequis : Docker Desktop (Windows, macOS) ou Docker Engine + Compose (Linux).
 
@@ -45,6 +56,19 @@ docker compose stop                                          # fin de journée (
 Les commandes sont identiques sous Windows (PowerShell), macOS et Linux.
 Le fichier `.env` est facultatif : copiez `.env.example` en `.env` uniquement pour changer un port déjà occupé.
 
+## Démarrer le laboratoire — Jour 2
+
+Prérequis supplémentaires : JDK 21, Maven et le port 8081 libre (Schema Registry).
+
+```bash
+cd jour-2/infrastructure
+docker compose up -d --wait      # même cluster (données du Jour 1 conservées) + Schema Registry
+cd ../kafka-java
+mvn compile                      # télécharge les dépendances au premier lancement
+```
+
+La création des topics et le lancement de chaque démo sont décrits dans `COMMANDES-KAFKA.pdf`.
+
 ## Handbook
 
 Référence Apache Kafka 4.x (commandes CLI, configuration, KRaft, offsets, consumer groups,
@@ -55,8 +79,8 @@ après le clonage, ou en ligne sur **https://kafka.zolvensys.com/handbook/**.
 
 ```
 jour-1/            supports et laboratoire du Jour 1
+jour-2/            supports, laboratoire et projet Java du Jour 2
 handbook/          handbook Kafka (une seule page HTML)
-web/               site de l'espace participant (nginx + Traefik) — usage formateur
 ```
 
 ## Licence
